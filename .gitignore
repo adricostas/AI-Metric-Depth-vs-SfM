@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- Depth Anything V2 ---
+# Ignoramos el repo clonado si lo manejas como dependencia externa
+/Depth-Anything-V2/*
+
+# --- Model Weights ---
+checkpoints/
+*.pth
+*.onnx
+
+# --- Data & Output (Crucial) ---
+# Ignoramos los vídeos de entrada y frames extraídos
+#data/input_video/*
+#!data/input_video/.gitkeep
+data/frames/
+
+# Ignoramos los resultados de COLMAP y reconstrucciones
+data/output/*
+!data/output/.gitkeep
+
+# Ignoramos mapas de profundidad generados (npy)
+data/depthmaps/
+
+# --- OS & IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
